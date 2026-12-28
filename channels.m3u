@@ -1,5 +1,5 @@
 #EXTM3U
-#X-LIST:2026122802
+#X-LIST:2026122901
 # Only channels the owner asked for, and only from addresses run by or for the broadcaster itself.
 # Library.inSequence puts them in order by country, then genre, then number. X-ALTERNATE lines are tried when the main address fails.
 #X-SECTION:Pakistan
@@ -282,6 +282,8 @@ https://www.youtube.com/channel/UCwmZiChSryoWQCZMIQezgTg/live
 https://www.youtube.com/channel/UCZEPItn2Nb62Zso5eohHAAA/live
 #EXTINF:-1 tvg-chno="536" tvg-logo="file:///android_asset/logos/river-monsters.webp" group-title="UK: Documentary",River Monsters
 https://www.youtube.com/channel/UComwL29zYKujb1JhkB0EcGA/live
+#EXTINF:-1 tvg-chno="581" tvg-logo="https://yt3.googleusercontent.com/MOJZbVYYn0xBmutMqMJNiyrrkd87gD9SaY2xu0pyKZVfg4j5Vx4qrLXreBDleUsc4125K43sRQ=s240-c-k-c0x00ffffff-no-rj" group-title="UK: Documentary",BBC Earth Science
+https://www.youtube.com/channel/UCdsOTr6SmDrxuWE7sJFrkhQ/live
 #EXTINF:-1 tvg-chno="213" tvg-logo="file:///android_asset/logos/abc-news-live.webp" group-title="USA: News",ABC News Live
 https://www.youtube.com/channel/UCBi2mrWuNuyYy4gbM6fU18Q/live
 #EXTINF:-1 tvg-chno="214" tvg-logo="file:///android_asset/logos/cbs-news.webp" group-title="USA: News",CBS News 24/7
@@ -318,6 +320,8 @@ https://www.youtube.com/channel/UC8vlSRxiA762xHLbeJfFCow/live
 https://www.youtube.com/channel/UCqZgXCDMH_b22fMkva1HQag/live
 #EXTINF:-1 tvg-chno="549" tvg-logo="file:///android_asset/logos/unsolved-mysteries.webp" group-title="USA: Entertainment",Unsolved Mysteries
 https://www.youtube.com/channel/UCzirOgADPOz0eapgwBcX9Gw/live
+#EXTINF:-1 tvg-chno="582" tvg-logo="https://yt3.googleusercontent.com/AHHVxk0AS_wQ4s3QybW6z388ZvCwd_yKU2PZpSr7B_hNx5I98aEH3AzR37Qv2NRusMlRHGRV1Q=s240-c-k-c0x00ffffff-no-rj" group-title="USA: Entertainment",Food Network
+https://www.youtube.com/channel/UC8Y-jrV8oR3s2Ix4viDkZtA/live
 #EXTINF:-1 tvg-chno="550" tvg-logo="file:///android_asset/logos/comet.webp" group-title="USA: Movies",Comet
 https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
 #EXTINF:-1 tvg-chno="551" tvg-logo="file:///android_asset/logos/classic-arts-showcase.webp" group-title="USA: Music",Classic Arts Showcase
@@ -334,6 +338,8 @@ https://www.youtube.com/channel/UCl3x43YzlP2RyWCNpOWV2oA/live
 https://www.youtube.com/channel/UC9YHZGzVhgZJRhqYOoBQ_zA/live
 #EXTINF:-1 tvg-chno="458" tvg-logo="file:///android_asset/logos/battlebots.webp" group-title="USA: Sports",BattleBots
 https://www.youtube.com/channel/UCxNDM5ZhvDa_Z1qTUap7IRw/live
+#EXTINF:-1 tvg-chno="583" tvg-logo="https://yt3.googleusercontent.com/zBx7SC5_M0HdWX4jYDSRKe7JEG_a1onTvmN1P0fbISMJQc3NHimVDcqW-ayeQwPSpeaAQDXbBVU=s240-c-k-c0x00ffffff-no-rj" group-title="USA: Sports",WCW Wrestling
+https://www.youtube.com/channel/UCbGG2hv4cWmIrBAIhGiCdSg/live
 #EXTINF:-1 tvg-chno="416" tvg-logo="file:///android_asset/logos/cartoon-network.webp" group-title="USA: Kids",Cartoon Network
 https://www.youtube.com/channel/UCGydrkfIhUDNCotYQI8TJhA/live
 #EXTINF:-1 tvg-chno="418" tvg-logo="file:///android_asset/logos/wb-kids.webp" group-title="USA: Kids",WB Kids
@@ -384,6 +390,8 @@ https://www.youtube.com/channel/UCRZPkuHwaoKwTP3CYPdVldg/live
 https://www.youtube.com/channel/UCUMZ7gohGI9HcU9VNsr2FJQ/live
 #EXTINF:-1 tvg-chno="554" tvg-logo="file:///android_asset/logos/dog-whisperer.webp" group-title="USA: Documentary",Dog Whisperer
 https://www.youtube.com/channel/UCKkgCvvkkMefX-cNTOqAGsA/live
+#EXTINF:-1 tvg-chno="584" tvg-logo="https://yt3.googleusercontent.com/4o29ZduZnGmxuRtqNf50bJtzmUtWaeh4W4cYuEXvQBz887R75UMRboX4zbNe71EO4hGgwwnr=s240-c-k-c0x00ffffff-no-rj" group-title="USA: Documentary",National Geographic Live
+https://www.youtube.com/channel/UCpVm7bg6pXKo1Pr6k5kxG9A/live
 #EXTINF:-1 tvg-chno="516" tvg-logo="file:///android_asset/logos/hamdard-tv.webp" group-title="Canada: Punjabi",Hamdard TV
 https://tv.hamdardtv.com/hamdard/index.m3u8
 #EXTINF:-1 tvg-chno="517" tvg-logo="file:///android_asset/logos/sanjha-tv.webp" group-title="Canada: Punjabi",Sanjha TV
@@ -418,6 +426,8 @@ https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 tvg-chno="217" tvg-logo="file:///android_asset/logos/i24news.webp" group-title="World: News",i24NEWS
 https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-chno="585" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kWAyYX8IuruW0YuQuEK6Jn-cfqZZ8oFZCcpy7HnzB3C_FA=s240-c-k-c0x00ffffff-no-rj" group-title="World: Entertainment",KBS World
+https://www.youtube.com/channel/UC5BMQOsAB8hKUyHu9KI6yig/live
 #EXTINF:-1 tvg-chno="403" tvg-logo="file:///android_asset/logos/squash-tv.webp" group-title="World: Sports",Squash TV
 https://www.youtube.com/channel/UCklie6BM0fhFvzWYqQVoCTA/live
 #EXTINF:-1 tvg-chno="405" tvg-logo="file:///android_asset/logos/ht-spor.webp" group-title="World: Sports",HT Spor
