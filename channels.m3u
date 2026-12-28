@@ -1,0 +1,446 @@
+#EXTM3U
+#X-LIST:2026122802
+# Only channels the owner asked for, and only from addresses run by or for the broadcaster itself.
+# Library.inSequence puts them in order by country, then genre, then number. X-ALTERNATE lines are tried when the main address fails.
+#X-SECTION:Pakistan
+#X-SECTION:India
+#X-SECTION:UAE
+#X-SECTION:UK
+#X-SECTION:USA
+#X-SECTION:Canada
+#X-SECTION:World
+#EXTINF:-1 tvg-chno="1" tvg-logo="file:///android_asset/logos/ptv-news.webp" group-title="Pakistan: News",PTV News
+https://www.youtube.com/channel/UC5RvV_LtR1dxPCVFGw6dxXA/live
+#EXTINF:-1 tvg-chno="2" tvg-logo="file:///android_asset/logos/geo-news.webp" group-title="Pakistan: News",Geo News
+https://www.youtube.com/channel/UC_vt34wimdCzdkrzVejwX9g/live
+#EXTINF:-1 tvg-chno="3" tvg-logo="file:///android_asset/logos/ary-news.webp" group-title="Pakistan: News",ARY News
+https://www.youtube.com/channel/UCMmpLL2ucRHAXbNHiCPyIyg/live
+#EXTINF:-1 tvg-chno="4" tvg-logo="file:///android_asset/logos/samaa.webp" group-title="Pakistan: News",Samaa TV
+https://www.youtube.com/channel/UCJekW1Vj5fCVEGdye_mBN6Q/live
+#EXTINF:-1 tvg-chno="5" tvg-logo="file:///android_asset/logos/dunya-news.webp" group-title="Pakistan: News",Dunya News
+#X-ALTERNATE:https://intl.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#X-ALTERNATE:https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#X-ALTERNATE:https://www.youtube.com/channel/UCnMBV5Iw4WqKILKue1nP6Hg/live
+https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-logo="file:///android_asset/logos/express-news.webp" group-title="Pakistan: News",Express News
+https://www.youtube.com/channel/UCTur7oM6mLL0rM2k0znuZpQ/live
+#EXTINF:-1 tvg-chno="7" tvg-logo="file:///android_asset/logos/hum-news.webp" group-title="Pakistan: News",Hum News
+https://www.youtube.com/channel/UC0Um3pnZ2WGBEeoA3BX2sKw/live
+#EXTINF:-1 tvg-chno="8" tvg-logo="file:///android_asset/logos/aaj-news.webp" group-title="Pakistan: News",Aaj News
+https://www.youtube.com/channel/UCgBAPAcLsh_MAPvJprIz89w/live
+#EXTINF:-1 tvg-chno="9" tvg-logo="file:///android_asset/logos/dawn-news.webp" group-title="Pakistan: News",Dawn News
+https://www.youtube.com/channel/UCaxR-D8FjZ-2otbU0_Y2grg/live
+#EXTINF:-1 tvg-chno="10" tvg-logo="file:///android_asset/logos/bol-news.webp" group-title="Pakistan: News",BOL News
+https://www.youtube.com/channel/UCz2yxQJZgiB_5elTzqV7FiQ/live
+#EXTINF:-1 tvg-chno="11" tvg-logo="file:///android_asset/logos/92-news.webp" group-title="Pakistan: News",92 News
+https://www.youtube.com/channel/UCsgC5cbz3DE2Shh34gNKiog/live
+#EXTINF:-1 tvg-chno="12" tvg-logo="file:///android_asset/logos/24-digital.webp" group-title="Pakistan: News",24 Digital
+https://www.youtube.com/channel/UCcmpeVbSSQlZRvHfdC-CRwg/live
+#EXTINF:-1 tvg-chno="13" tvg-logo="file:///android_asset/logos/gnn.webp" group-title="Pakistan: News",GNN
+https://www.youtube.com/channel/UC35KuZBNIj4S5Ls0yjY-UHQ/live
+#EXTINF:-1 tvg-chno="14" tvg-logo="file:///android_asset/logos/public-news.webp" group-title="Pakistan: News",Public News
+https://www.youtube.com/channel/UCElJZvY_RVra6qjD8WSQYog/live
+#EXTINF:-1 tvg-chno="15" tvg-logo="file:///android_asset/logos/such-tv.webp" group-title="Pakistan: News",Such TV
+#X-ALTERNATE:https://www.youtube.com/channel/UCyNUtOyKbLZaOgy3rhe_3lQ/live
+https://video.primexsports.com/suchnews/live/playlist.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-logo="file:///android_asset/logos/lahore-news.webp" group-title="Pakistan: News",Lahore News
+#X-ALTERNATE:https://www.youtube.com/channel/UC0CbUVRC1d1RvunYbp3w2qQ/live
+https://vcdn.dunyanews.tv/lahorelive/ngrp:lnews_1_all/playlist.m3u8
+#EXTINF:-1 tvg-chno="464" tvg-logo="file:///android_asset/logos/365-news.webp" group-title="Pakistan: News",365 News
+https://www.youtube.com/channel/UCJ9Xm9zuJ9w-S7qoDO8N-wA/live
+#EXTINF:-1 tvg-chno="465" tvg-logo="file:///android_asset/logos/gtv-news.webp" group-title="Pakistan: News",GTV News
+https://www.youtube.com/channel/UC6XLG5YjZfK1p5oY5MJ3NMw/live
+#EXTINF:-1 tvg-chno="466" tvg-logo="file:///android_asset/logos/suno-news.webp" group-title="Pakistan: News",Suno News
+https://www.youtube.com/channel/UCB82Zom1MYh8VV4q7wXkfGA/live
+#EXTINF:-1 tvg-chno="560" tvg-logo="file:///android_asset/logos/k21-news.webp" group-title="Pakistan: News",K21 News
+https://www.youtube.com/channel/UConNt7VZRP-w8hwTRPZ6WeQ/live
+#EXTINF:-1 tvg-chno="561" tvg-logo="file:///android_asset/logos/metro-1-news.webp" group-title="Pakistan: News",Metro 1 News
+https://www.youtube.com/channel/UCAu16_bjhalIo--a_H7_2Pg/live
+#EXTINF:-1 tvg-chno="562" tvg-logo="file:///android_asset/logos/aik-news.webp" group-title="Pakistan: News",Aik News
+https://www.youtube.com/channel/UCgodvJzJEzzJFaQO3rmqJbA/live
+#EXTINF:-1 tvg-chno="563" tvg-logo="file:///android_asset/logos/7-news.webp" group-title="Pakistan: News",7 News
+https://www.youtube.com/channel/UCpuUm0ke4QnbEb9syWwPW8g/live
+#EXTINF:-1 tvg-chno="564" tvg-logo="file:///android_asset/logos/channel-5-news.webp" group-title="Pakistan: News",Channel 5 News
+https://www.youtube.com/channel/UC_XJhq0u8AkMaCwLDH_PjxA/live
+#EXTINF:-1 tvg-chno="565" tvg-logo="file:///android_asset/logos/ntn-news.webp" group-title="Pakistan: News",NTN News
+https://www.youtube.com/channel/UCzaXjIvOn8luqV--L7QQO3A/live
+#EXTINF:-1 tvg-chno="566" tvg-logo="file:///android_asset/logos/dm-news-urdu.webp" group-title="Pakistan: News",DM News Urdu
+https://www.youtube.com/channel/UCWs6AzDD51lkhQNEQSRYXMQ/live
+#EXTINF:-1 tvg-chno="18" tvg-logo="file:///android_asset/logos/pakistan-tv.webp" group-title="Pakistan: English news",Pakistan TV
+https://www.youtube.com/channel/UCj-e7yp2_-qE-TPritppZGQ/live
+#EXTINF:-1 tvg-chno="567" tvg-logo="file:///android_asset/logos/express-24-7.webp" group-title="Pakistan: English news",Express 24/7
+https://www.youtube.com/channel/UChIuhkkpvko96tBYzRU9pyQ/live
+#EXTINF:-1 tvg-chno="568" tvg-logo="file:///android_asset/logos/asia-one-news.webp" group-title="Pakistan: English news",Asia One News
+https://www.youtube.com/channel/UCQ6bL2errmjnP7JIr3E8kXw/live
+#EXTINF:-1 tvg-chno="569" tvg-logo="file:///android_asset/logos/seen-profit.webp" group-title="Pakistan: Business",Seen Profit
+https://www.youtube.com/channel/UC40DaqkLzB94CkQNjM7m0cA/live
+#EXTINF:-1 tvg-chno="21" tvg-logo="file:///android_asset/logos/rohi.webp" group-title="Pakistan: Punjabi and Saraiki",Rohi
+https://www.youtube.com/channel/UCHlCp7kL8jC9HJrSVJuNJzA/live
+#EXTINF:-1 tvg-chno="22" tvg-logo="file:///android_asset/logos/city-42.webp" group-title="Pakistan: Punjabi and Saraiki",City 42
+https://www.youtube.com/channel/UCdTup4kK7Ze08KYp7ReiuMw/live
+#EXTINF:-1 tvg-chno="23" tvg-logo="file:///android_asset/logos/city-41.webp" group-title="Pakistan: Punjabi and Saraiki",City 41
+https://www.youtube.com/channel/UC6UW8OOQQBGdwmnaYLh-qdw/live
+#EXTINF:-1 tvg-chno="570" tvg-logo="file:///android_asset/logos/sun-news.webp" group-title="Pakistan: Punjabi and Saraiki",Sun News
+https://www.youtube.com/channel/UCzislLLPhE4aRd-k-WLdLVQ/live
+#EXTINF:-1 tvg-chno="459" tvg-logo="file:///android_asset/logos/discover-pakistan.webp" group-title="Pakistan: Entertainment",Discover Pakistan
+https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
+#EXTINF:-1 tvg-chno="461" tvg-logo="file:///android_asset/logos/ary-digital-live.webp" group-title="Pakistan: Entertainment",ARY Digital Live
+https://www.youtube.com/channel/UC4JCksJF76g_MdzPVBJoC3Q/live
+#EXTINF:-1 tvg-chno="462" tvg-logo="file:///android_asset/logos/pakistan-cricket-live.webp" group-title="Pakistan: Sports",Pakistan Cricket Live
+https://www.youtube.com/channel/UCiWrjBhlICf_L_RK5y6Vrxw/live
+#EXTINF:-1 tvg-chno="463" tvg-logo="file:///android_asset/logos/kids-land-urdu.webp" group-title="Pakistan: Kids",Kids Land Urdu
+https://www.youtube.com/channel/UCZMKZS3L9GfhcFkMyBRoVFg/live
+#EXTINF:-1 tvg-chno="467" tvg-logo="file:///android_asset/logos/kids-tv-urdu.webp" group-title="Pakistan: Kids",Kids TV Urdu
+https://www.youtube.com/channel/UCbjJxGcibjUAnDGRiIuFNyA/live
+#EXTINF:-1 tvg-chno="571" tvg-logo="file:///android_asset/logos/noor-ki-dunya.webp" group-title="Pakistan: Kids",Noor Ki Dunya
+https://www.youtube.com/channel/UC8Pr8K4eAs5yjRwyxvWebrg/live
+#EXTINF:-1 tvg-chno="572" tvg-logo="file:///android_asset/logos/diana-and-roma-urdu.webp" group-title="Pakistan: Kids",Diana and Roma Urdu
+https://www.youtube.com/channel/UCNzz0l9gWMdeEbyNVWKnFBA/live
+#EXTINF:-1 tvg-chno="19" tvg-logo="file:///android_asset/logos/ary-qtv.webp" group-title="Pakistan: Islamic",ARY Qtv
+https://www.youtube.com/channel/UCE2oY4S4wOu6WofU2YbfWsw/live
+#EXTINF:-1 tvg-chno="20" tvg-logo="file:///android_asset/logos/madani.webp" group-title="Pakistan: Islamic",Madani Channel
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
+#EXTINF:-1 tvg-chno="460" tvg-logo="file:///android_asset/logos/madani-english.webp" group-title="Pakistan: Islamic",Madani Channel English
+https://streaming.madanichannel.tv/static/streaming-playlists/hls/c6a600b0-82cb-454a-8953-2bb2bb372edc/master.m3u8
+#EXTINF:-1 tvg-chno="573" tvg-logo="file:///android_asset/logos/paigham-tv.webp" group-title="Pakistan: Islamic",Paigham TV
+https://www.youtube.com/channel/UC7hyoc-WXYfxHRZQAMWRyYQ/live
+#EXTINF:-1 tvg-chno="574" tvg-logo="file:///android_asset/logos/al-ehsaan-tv.webp" group-title="Pakistan: Islamic",Al Ehsaan TV
+https://www.youtube.com/channel/UC35DFBfGRqIGWYYgs_KiPQQ/live
+#EXTINF:-1 tvg-chno="101" tvg-logo="file:///android_asset/logos/aaj-tak.webp" group-title="India: News",Aaj Tak
+#X-ALTERNATE:https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_404p/chunks.m3u8
+https://aajtaklive-amd.akamaized.net/hls/live/2014416/aajtak/aajtaklive/live_720p/chunks.m3u8
+#EXTINF:-1 tvg-chno="102" tvg-logo="file:///android_asset/logos/abp-news.webp" group-title="India: News",ABP News
+https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8
+#EXTINF:-1 tvg-chno="103" tvg-logo="file:///android_asset/logos/zee-news.webp" group-title="India: News",Zee News
+https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
+#EXTINF:-1 tvg-chno="104" tvg-logo="file:///android_asset/logos/ndtv-india.webp" group-title="India: News",NDTV India
+https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
+#EXTINF:-1 tvg-chno="105" tvg-logo="file:///android_asset/logos/india-tv.webp" group-title="India: News",India TV
+https://pl-indiatvnews.akamaized.net/out/v1/db79179b608641ceaa5a4d0dd0dca8da/index.m3u8
+#EXTINF:-1 tvg-chno="106" tvg-logo="file:///android_asset/logos/india-news.webp" group-title="India: News",India News
+https://www.youtube.com/channel/UCcH1_Lw_VbQoxGgDJ2OW0LQ/live
+#EXTINF:-1 tvg-chno="107" tvg-logo="file:///android_asset/logos/news-nation.webp" group-title="India: News",News Nation
+#X-ALTERNATE:https://www.youtube.com/channel/UCsNdeLwEZf86swPD3qJJ7Dw/live
+https://newsnation18.akamaized.net/newsnation18/master.m3u8
+#EXTINF:-1 tvg-chno="108" tvg-logo="file:///android_asset/logos/zee-bharat.webp" group-title="India: News",Zee Bharat
+https://www.youtube.com/channel/UCQ1_ZYkmnTBVJjCNIleGyeg/live
+#EXTINF:-1 tvg-chno="109" tvg-logo="file:///android_asset/logos/sudarshan-news.webp" group-title="India: News",Sudarshan News
+https://www.youtube.com/channel/UCNBEfg_PfpSjk8DqiafJJhg/live
+#EXTINF:-1 tvg-chno="110" tvg-logo="file:///android_asset/logos/surya-samachar.webp" group-title="India: News",Surya Samachar
+https://www.youtube.com/channel/UC79lA_9kfVC9jxAJ4QzypMg/live
+#EXTINF:-1 tvg-chno="111" tvg-logo="file:///android_asset/logos/sansad-tv.webp" group-title="India: News",Sansad TV
+#X-ALTERNATE:https://playhls.media.nic.in/hls/live/rstv/rstv.m3u8
+#X-ALTERNATE:https://www.youtube.com/channel/UCISgnSNwqQ2i8lhCun3KtQg/live
+https://playhls.media.nic.in/live/lstv-360p/index.m3u8
+#EXTINF:-1 tvg-chno="468" tvg-logo="file:///android_asset/logos/news18-india-live.webp" group-title="India: News",News18 India Live
+https://www.youtube.com/channel/UCPP3etACgdUWvizcES1dJ8Q/live
+#EXTINF:-1 tvg-chno="469" tvg-logo="file:///android_asset/logos/news-24-live.webp" group-title="India: News",News 24 Live
+https://www.youtube.com/channel/UCuzS3rPQAYqHcLWqOFuY0pw/live
+#EXTINF:-1 tvg-chno="470" tvg-logo="file:///android_asset/logos/dd-news-live.webp" group-title="India: News",DD News Live
+https://www.youtube.com/channel/UCKwucPzHZ7zCUIf7If-Wo1g/live
+#EXTINF:-1 tvg-chno="471" tvg-logo="file:///android_asset/logos/bbc-news-hindi.webp" group-title="India: News",BBC News Hindi
+https://www.youtube.com/channel/UCN7B-QD0Qgn2boVH5Q0pOWg/live
+#EXTINF:-1 tvg-chno="472" tvg-logo="file:///android_asset/logos/news-india-24x7.webp" group-title="India: News",News India 24x7
+https://www.youtube.com/channel/UCdc2HCDypE5IhNRVGxmw-yw/live
+#EXTINF:-1 tvg-chno="473" tvg-logo="file:///android_asset/logos/hindi-khabar.webp" group-title="India: News",Hindi Khabar
+https://www.youtube.com/channel/UCOPWQbSgLrF3XV7oJo996fA/live
+#EXTINF:-1 tvg-chno="474" tvg-logo="file:///android_asset/logos/media9-news.webp" group-title="India: News",Media9 News
+https://www.youtube.com/channel/UCkX8jQUo_lRDpddduXBzQWg/live
+#EXTINF:-1 tvg-chno="475" tvg-logo="file:///android_asset/logos/dd-kisan.webp" group-title="India: News",DD Kisan
+https://www.youtube.com/channel/UCnDfmcUyhgJp6xC1LmBLfUg/live
+#EXTINF:-1 tvg-chno="112" tvg-logo="file:///android_asset/logos/ndtv-24x7.webp" group-title="India: English news",NDTV 24x7
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+#EXTINF:-1 tvg-chno="113" tvg-logo="file:///android_asset/logos/wion.webp" group-title="India: English news",WION
+#X-ALTERNATE:https://d7x8z4yuq42qn.cloudfront.net/index_5.m3u8
+#X-ALTERNATE:https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
+#EXTINF:-1 tvg-chno="520" tvg-logo="file:///android_asset/logos/cnn-news18.webp" group-title="India: English news",CNN-News18
+https://www.youtube.com/channel/UCef1-8eOpJgud7szVPlZQAQ/live
+#EXTINF:-1 tvg-chno="521" tvg-logo="file:///android_asset/logos/india-today.webp" group-title="India: English news",India Today
+https://www.youtube.com/channel/UCYPvAwZP8pZhSMW8qs7cVCw/live
+#EXTINF:-1 tvg-chno="522" tvg-logo="file:///android_asset/logos/india-today-global.webp" group-title="India: English news",India Today Global
+https://www.youtube.com/channel/UCq6L7JFb3gqCNDD2tjWAhBw/live
+#EXTINF:-1 tvg-chno="523" tvg-logo="file:///android_asset/logos/times-now.webp" group-title="India: English news",Times Now
+https://www.youtube.com/channel/UC6RJ7-PaXg6TIH2BzZfTV7w/live
+#EXTINF:-1 tvg-chno="524" tvg-logo="file:///android_asset/logos/mirror-now.webp" group-title="India: English news",Mirror Now
+https://www.youtube.com/channel/UCWCEYVwSqr7Epo6sSCfUgiw/live
+#EXTINF:-1 tvg-chno="525" tvg-logo="file:///android_asset/logos/dd-india.webp" group-title="India: English news",DD India
+https://www.youtube.com/channel/UCGDQNvybfDDeGTf4GtigXaw/live
+#EXTINF:-1 tvg-chno="526" tvg-logo="file:///android_asset/logos/newsx.webp" group-title="India: English news",NewsX
+https://www.youtube.com/channel/UCytSP0M0Jdnw6qIy3Y-nTig/live
+#EXTINF:-1 tvg-chno="559" tvg-logo="file:///android_asset/logos/republic-tv.webp" group-title="India: English news",Republic TV
+https://www.youtube.com/channel/UCwqusr8YDwM-3mEYTDeJHzw/live
+#EXTINF:-1 tvg-chno="476" tvg-logo="file:///android_asset/logos/zee-business.webp" group-title="India: Business",Zee Business
+https://www.youtube.com/channel/UCkXopQ3ubd-rnXnStZqCl2w/live
+#EXTINF:-1 tvg-chno="477" tvg-logo="file:///android_asset/logos/cnbc-awaaz.webp" group-title="India: Business",CNBC Awaaz
+https://www.youtube.com/channel/UCQIycDaLsBpMKjOCeaKUYVg/live
+#EXTINF:-1 tvg-chno="478" tvg-logo="file:///android_asset/logos/et-now-swadesh.webp" group-title="India: Business",ET Now Swadesh
+https://www.youtube.com/channel/UCD3CdwT8lTCe5ZGHbUBxmWA/live
+#EXTINF:-1 tvg-chno="528" tvg-logo="file:///android_asset/logos/ndtv-profit.webp" group-title="India: Business",NDTV Profit
+https://www.youtube.com/channel/UC3uJIdRFTGgLWrUziaHbzrg/live
+#EXTINF:-1 tvg-chno="529" tvg-logo="file:///android_asset/logos/cnbc-tv18.webp" group-title="India: Business",CNBC-TV18
+https://www.youtube.com/channel/UCmRbHAgG2k2vDUvb3xsEunQ/live
+#EXTINF:-1 tvg-chno="530" tvg-logo="file:///android_asset/logos/et-now.webp" group-title="India: Business",ET Now
+https://www.youtube.com/channel/UCI_mwTKUhicNzFrhm33MzBQ/live
+#EXTINF:-1 tvg-chno="505" tvg-logo="file:///android_asset/logos/news18-urdu.webp" group-title="India: Urdu",News18 Urdu
+https://www.youtube.com/channel/UC9IQhNgS43lmUdU-KdGyb0A/live
+#EXTINF:-1 tvg-chno="506" tvg-logo="file:///android_asset/logos/dd-urdu.webp" group-title="India: Urdu",DD Urdu
+https://www.youtube.com/channel/UCu9Fj9QRAg26ZY9DhF8HSrQ/live
+#EXTINF:-1 tvg-chno="499" tvg-logo="file:///android_asset/logos/ptc-news.webp" group-title="India: Punjabi news",PTC News
+https://www.youtube.com/channel/UCQLEbraENUGWh6p1Rv664rQ/live
+#EXTINF:-1 tvg-chno="500" tvg-logo="file:///android_asset/logos/news18-punjab.webp" group-title="India: Punjabi news",News18 Punjab
+https://www.youtube.com/channel/UC-crZTQNRzZgzyighTKF0nQ/live
+#EXTINF:-1 tvg-chno="501" tvg-logo="file:///android_asset/logos/living-india-news.webp" group-title="India: Punjabi news",Living India News
+https://www.youtube.com/channel/UC68JhJpCRYYhOcO054zw_Ew/live
+#EXTINF:-1 tvg-chno="502" tvg-logo="file:///android_asset/logos/daily-post-tv.webp" group-title="India: Punjabi news",Daily Post TV
+https://www.youtube.com/channel/UCYKraKRdXIh9FncBH0NdKvQ/live
+#EXTINF:-1 tvg-chno="114" tvg-logo="file:///android_asset/logos/dangal.webp" group-title="India: Entertainment",Dangal
+https://live-dangal.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-chno="447" tvg-logo="file:///android_asset/logos/aap-ki-adalat.webp" group-title="India: Entertainment",Aap Ki Adalat
+https://www.youtube.com/channel/UCB5C3oyks1QkFdKIN-7WopQ/live
+#EXTINF:-1 tvg-chno="507" tvg-logo="file:///android_asset/logos/dd-bharati.webp" group-title="India: Entertainment",DD Bharati
+https://www.youtube.com/channel/UCIAnlTV3O9NYWMI-DwYZaWg/live
+#EXTINF:-1 tvg-chno="508" tvg-logo="file:///android_asset/logos/vii-media.webp" group-title="India: Entertainment",Vii Media
+https://viimedia.akamaized.net/viimedia/master.m3u8
+#EXTINF:-1 tvg-chno="121" tvg-logo="file:///android_asset/logos/dangal-2.webp" group-title="India: Movies",Dangal 2
+https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-chno="122" tvg-logo="file:///android_asset/logos/pitaara.webp" group-title="India: Movies",Pitaara
+https://vg-pitaaratvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-583798/playlist.m3u8
+#EXTINF:-1 tvg-chno="115" tvg-logo="file:///android_asset/logos/zoom.webp" group-title="India: Music",Zoom
+https://www.youtube.com/channel/UCotI-SqRXnkAZX4bMqlRNjw/live
+#EXTINF:-1 tvg-chno="448" tvg-logo="file:///android_asset/logos/yrf-music.webp" group-title="India: Music",YRF Music
+https://www.youtube.com/channel/UCjeD2I8jwXg2l_nvXb_6Hzw/live
+#EXTINF:-1 tvg-chno="509" tvg-logo="file:///android_asset/logos/tips-music.webp" group-title="India: Music",Tips Music
+https://www.youtube.com/channel/UCJrDMFOdv1I2k8n9oK_V21w/live
+#EXTINF:-1 tvg-chno="504" tvg-logo="file:///android_asset/logos/tabbar-hits.webp" group-title="India: Punjabi music",Tabbar Hits
+https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
+#EXTINF:-1 tvg-chno="428" tvg-logo="file:///android_asset/logos/masha.webp" group-title="India: Kids",Masha and the Bear (Hindi)
+https://www.youtube.com/channel/UCpgG0rtKd-CTzStI9w2ibkg/live
+#EXTINF:-1 tvg-chno="440" tvg-logo="file:///android_asset/logos/transformers-hindi.webp" group-title="India: Kids",Transformers (Hindi)
+https://www.youtube.com/channel/UCRK_cuk_UAQqXgmsf4gW2-w/live
+#EXTINF:-1 tvg-chno="510" tvg-logo="file:///android_asset/logos/kids-tv-india.webp" group-title="India: Kids",Kids TV India
+https://www.youtube.com/channel/UCIoYRidFfgTTLZOa7rQQRjg/live
+#EXTINF:-1 tvg-chno="511" tvg-logo="file:///android_asset/logos/little-treehouse-india.webp" group-title="India: Kids",Little Treehouse India
+https://www.youtube.com/channel/UCv2nZeFsPelH6I4LNWYn5TA/live
+#EXTINF:-1 tvg-chno="512" tvg-logo="file:///android_asset/logos/nimboo-kids.webp" group-title="India: Kids",Nimboo Kids
+https://www.youtube.com/channel/UCf4-1iHEgNgNWH_HKmYAtcw/live
+#EXTINF:-1 tvg-chno="513" tvg-logo="file:///android_asset/logos/chardikla-time-tv.webp" group-title="India: Sikh",Chardikla Time TV
+#X-ALTERNATE:https://www.youtube.com/channel/UCIFe2_i2p_cBgWrPUyIA76g/live
+https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playlist.m3u8
+#EXTINF:-1 tvg-chno="514" tvg-logo="file:///android_asset/logos/chardikla-gurbani-tv.webp" group-title="India: Sikh",Chardikla Gurbani TV
+https://chardikalatimestv.gigabitcdn.net/in-chardikala/chardikala-gurbani-tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="515" tvg-logo="file:///android_asset/logos/chardikla-north-america.webp" group-title="India: Sikh",Chardikla North America
+https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
+#EXTINF:-1 tvg-chno="415" tvg-logo="file:///android_asset/logos/sky-news-arabia.webp" group-title="UAE: News",Sky News Arabia
+https://www.youtube.com/channel/UCIJXOvggjKtCagMfxvcCzAA/live
+#EXTINF:-1 tvg-chno="410" tvg-logo="file:///android_asset/logos/sharjah-tv.webp" group-title="UAE: General",Sharjah TV
+https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="411" tvg-logo="file:///android_asset/logos/sharjah-2.webp" group-title="UAE: General",Sharjah 2
+https://live.kwikmotion.com/smc2live/smc2tv.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="412" tvg-logo="file:///android_asset/logos/al-wousta.webp" group-title="UAE: General",Al Wousta
+https://live.kwikmotion.com/alwoustalive/alwoustatv.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="413" tvg-logo="file:///android_asset/logos/al-sharqiya-kalba.webp" group-title="UAE: General",Al Sharqiya Kalba
+https://live.kwikmotion.com/kablatvlive/kabtv1.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="401" tvg-logo="file:///android_asset/logos/t10.webp" group-title="UAE: Sports",Abu Dhabi T10 Cricket
+https://www.youtube.com/channel/UCgNs5GVvw5Td-05qp22sPLg/live
+#EXTINF:-1 tvg-chno="414" tvg-logo="file:///android_asset/logos/sharjah-quran.webp" group-title="UAE: Islamic",Sharjah Quran
+https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="206" tvg-logo="file:///android_asset/logos/sky-news.webp" group-title="UK: News",Sky News
+https://www.youtube.com/channel/UCoMdktPbSTixAyNGwb-UYkQ/live
+#EXTINF:-1 tvg-chno="531" tvg-logo="file:///android_asset/logos/gb-news.webp" group-title="UK: News",GB News
+#X-ALTERNATE:https://www.youtube.com/channel/UC0vn8ISa4LKMunLbzaXLnOQ/live
+https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8
+#EXTINF:-1 tvg-chno="532" tvg-logo="file:///android_asset/logos/talktv.webp" group-title="UK: News",TalkTV
+https://www.youtube.com/channel/UCm0yTweyAa0PwEIp0l3N_gA/live
+#EXTINF:-1 tvg-chno="454" tvg-logo="file:///android_asset/logos/top-gear-classic.webp" group-title="UK: Entertainment",Top Gear Classic
+https://www.youtube.com/channel/UCx6xmIOXqnQ79ZI6VVpARXw/live
+#EXTINF:-1 tvg-chno="533" tvg-logo="file:///android_asset/logos/midsomer-murders.webp" group-title="UK: Entertainment",Midsomer Murders
+https://www.youtube.com/channel/UCje1uMnkMZES0ejxVOvxf1A/live
+#EXTINF:-1 tvg-chno="534" tvg-logo="file:///android_asset/logos/watchmojo-uk.webp" group-title="UK: Entertainment",WatchMojo UK
+https://www.youtube.com/channel/UCMm0YNfHOCA-bvHmOBSx-ZA/live
+#EXTINF:-1 tvg-chno="404" tvg-logo="file:///android_asset/logos/talksport.webp" group-title="UK: Sports",talkSPORT
+https://www.youtube.com/channel/UCWw6scNyopJ0yjMu1SyOEyw/live
+#EXTINF:-1 tvg-chno="407" tvg-logo="file:///android_asset/logos/goodwood.webp" group-title="UK: Sports",Goodwood Racing
+https://www.youtube.com/channel/UC8rador8CU-pTJ6p7WNiv6w/live
+#EXTINF:-1 tvg-chno="417" tvg-logo="file:///android_asset/logos/boomerang.webp" group-title="UK: Kids",Boomerang Live
+https://www.youtube.com/channel/UCmst562fALOY2cKb4IFgqEg/live
+#EXTINF:-1 tvg-chno="426" tvg-logo="file:///android_asset/logos/peppa-pig.webp" group-title="UK: Kids",Peppa Pig
+https://www.youtube.com/channel/UCAOtE1V7Ots4DjM8JLlrYgg/live
+#EXTINF:-1 tvg-chno="442" tvg-logo="file:///android_asset/logos/numberblocks.webp" group-title="UK: Kids",Numberblocks
+https://www.youtube.com/channel/UCPlwvN0w4qFSP1FllALB92w/live
+#EXTINF:-1 tvg-chno="443" tvg-logo="file:///android_asset/logos/hey-duggee.webp" group-title="UK: Kids",Hey Duggee
+https://www.youtube.com/channel/UCj_mFUb-47d9QNiJ5556LjQ/live
+#EXTINF:-1 tvg-chno="444" tvg-logo="file:///android_asset/logos/cbeebies-live.webp" group-title="UK: Kids",CBeebies Live
+https://www.youtube.com/channel/UC0fXNmjDoC7ckPyT6qM8Urw/live
+#EXTINF:-1 tvg-chno="537" tvg-logo="file:///android_asset/logos/ben-and-holly.webp" group-title="UK: Kids",Ben and Holly
+https://www.youtube.com/channel/UC2UhuvjTIrR0Ck2KrkvRcuA/live
+#EXTINF:-1 tvg-chno="538" tvg-logo="file:///android_asset/logos/teletubbies.webp" group-title="UK: Kids",Teletubbies
+https://www.youtube.com/channel/UCOk55dAgB8VnMlhaTEMeX5A/live
+#EXTINF:-1 tvg-chno="449" tvg-logo="file:///android_asset/logos/bbc-earth-live.webp" group-title="UK: Documentary",BBC Earth Live
+https://www.youtube.com/channel/UCwmZiChSryoWQCZMIQezgTg/live
+#EXTINF:-1 tvg-chno="535" tvg-logo="file:///android_asset/logos/bbc-timestamp.webp" group-title="UK: Documentary",BBC Timestamp
+https://www.youtube.com/channel/UCZEPItn2Nb62Zso5eohHAAA/live
+#EXTINF:-1 tvg-chno="536" tvg-logo="file:///android_asset/logos/river-monsters.webp" group-title="UK: Documentary",River Monsters
+https://www.youtube.com/channel/UComwL29zYKujb1JhkB0EcGA/live
+#EXTINF:-1 tvg-chno="213" tvg-logo="file:///android_asset/logos/abc-news-live.webp" group-title="USA: News",ABC News Live
+https://www.youtube.com/channel/UCBi2mrWuNuyYy4gbM6fU18Q/live
+#EXTINF:-1 tvg-chno="214" tvg-logo="file:///android_asset/logos/cbs-news.webp" group-title="USA: News",CBS News 24/7
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+#EXTINF:-1 tvg-chno="215" tvg-logo="file:///android_asset/logos/nbc-news-now.webp" group-title="USA: News",NBC News Now
+https://www.youtube.com/channel/UCeY0bbntWzzVIaj2z3QigXg/live
+#EXTINF:-1 tvg-chno="216" tvg-logo="file:///android_asset/logos/livenow.webp" group-title="USA: News",LiveNOW from FOX
+https://www.youtube.com/channel/UCJg9wBPyKMNA5sRDnvzmkdg/live
+#EXTINF:-1 tvg-chno="539" tvg-logo="file:///android_asset/logos/cnn-headlines.webp" group-title="USA: News",CNN Headlines
+https://www.youtube.com/channel/UCupvZG-5ko_eiXAupbDfxWw/live
+#EXTINF:-1 tvg-chno="540" tvg-logo="file:///android_asset/logos/fox-weather.webp" group-title="USA: News",Fox Weather
+#X-ALTERNATE:https://www.youtube.com/channel/UC1FbPiXx59_ltnFVx7IxWow/live
+https://247wlive.foxweather.com/stream/index.m3u8
+#EXTINF:-1 tvg-chno="221" tvg-logo="file:///android_asset/logos/bloomberg.webp" group-title="USA: Business",Bloomberg TV
+#X-ALTERNATE:https://www.bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+https://www.bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-chno="541" tvg-logo="file:///android_asset/logos/yahoo-finance.webp" group-title="USA: Business",Yahoo Finance
+https://www.youtube.com/channel/UCEAZeUIeJs0IjQiqTCdVSIg/live
+#EXTINF:-1 tvg-chno="542" tvg-logo="file:///android_asset/logos/cnbc-marathon.webp" group-title="USA: Business",CNBC Marathon
+https://www.youtube.com/channel/UCvJJ_dzjViJCoLf5uKUTwoA/live
+#EXTINF:-1 tvg-chno="453" tvg-logo="file:///android_asset/logos/the-pet-collective.webp" group-title="USA: Entertainment",The Pet Collective
+https://www.youtube.com/channel/UCPIvT-zcQl2H0vabdXJGcpg/live
+#EXTINF:-1 tvg-chno="543" tvg-logo="file:///android_asset/logos/roar.webp" group-title="USA: Entertainment",Roar
+https://fast-channels.sinclairstoryline.com/TBD/index.m3u8
+#EXTINF:-1 tvg-chno="544" tvg-logo="file:///android_asset/logos/the-nest.webp" group-title="USA: Entertainment",The Nest
+https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
+#EXTINF:-1 tvg-chno="545" tvg-logo="file:///android_asset/logos/watchmojo.webp" group-title="USA: Entertainment",WatchMojo
+https://www.youtube.com/channel/UCaWd5_7JhbQBe4dknZhsHJg/live
+#EXTINF:-1 tvg-chno="546" tvg-logo="file:///android_asset/logos/the-carol-burnett-show.webp" group-title="USA: Entertainment",The Carol Burnett Show
+https://www.youtube.com/channel/UCry6nxAo2tfVyO6lEboiU3w/live
+#EXTINF:-1 tvg-chno="547" tvg-logo="file:///android_asset/logos/bewitched.webp" group-title="USA: Entertainment",Bewitched
+https://www.youtube.com/channel/UC8vlSRxiA762xHLbeJfFCow/live
+#EXTINF:-1 tvg-chno="548" tvg-logo="file:///android_asset/logos/the-munsters.webp" group-title="USA: Entertainment",The Munsters
+https://www.youtube.com/channel/UCqZgXCDMH_b22fMkva1HQag/live
+#EXTINF:-1 tvg-chno="549" tvg-logo="file:///android_asset/logos/unsolved-mysteries.webp" group-title="USA: Entertainment",Unsolved Mysteries
+https://www.youtube.com/channel/UCzirOgADPOz0eapgwBcX9Gw/live
+#EXTINF:-1 tvg-chno="550" tvg-logo="file:///android_asset/logos/comet.webp" group-title="USA: Movies",Comet
+https://fast-channels.sinclairstoryline.com/COMET/index.m3u8
+#EXTINF:-1 tvg-chno="551" tvg-logo="file:///android_asset/logos/classic-arts-showcase.webp" group-title="USA: Music",Classic Arts Showcase
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+#EXTINF:-1 tvg-chno="231" tvg-logo="file:///android_asset/logos/bein-sports-xtra.webp" group-title="USA: Sports",beIN Sports XTRA
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="402" tvg-logo="file:///android_asset/logos/wwe.webp" group-title="USA: Sports",WWE Vault
+https://www.youtube.com/channel/UCNSnSemXKDc9UEZ7m31wY9Q/live
+#EXTINF:-1 tvg-chno="408" tvg-logo="file:///android_asset/logos/monster-jam.webp" group-title="USA: Sports",Monster Jam
+https://www.youtube.com/channel/UCngNXEVdMZge3OpnD8Ca0Lw/live
+#EXTINF:-1 tvg-chno="409" tvg-logo="file:///android_asset/logos/outside-tv.webp" group-title="USA: Sports",Outside TV
+https://www.youtube.com/channel/UCl3x43YzlP2RyWCNpOWV2oA/live
+#EXTINF:-1 tvg-chno="456" tvg-logo="file:///android_asset/logos/wwe-nxt.webp" group-title="USA: Sports",WWE NXT
+https://www.youtube.com/channel/UC9YHZGzVhgZJRhqYOoBQ_zA/live
+#EXTINF:-1 tvg-chno="458" tvg-logo="file:///android_asset/logos/battlebots.webp" group-title="USA: Sports",BattleBots
+https://www.youtube.com/channel/UCxNDM5ZhvDa_Z1qTUap7IRw/live
+#EXTINF:-1 tvg-chno="416" tvg-logo="file:///android_asset/logos/cartoon-network.webp" group-title="USA: Kids",Cartoon Network
+https://www.youtube.com/channel/UCGydrkfIhUDNCotYQI8TJhA/live
+#EXTINF:-1 tvg-chno="418" tvg-logo="file:///android_asset/logos/wb-kids.webp" group-title="USA: Kids",WB Kids
+https://www.youtube.com/channel/UC9trsD1jCTXXtN3xIOIU8gg/live
+#EXTINF:-1 tvg-chno="419" tvg-logo="file:///android_asset/logos/cartoonito.webp" group-title="USA: Kids",Cartoonito
+https://www.youtube.com/channel/UCrFslqncMIdjD2WfB6pAcEg/live
+#EXTINF:-1 tvg-chno="420" tvg-logo="file:///android_asset/logos/disney-channel.webp" group-title="USA: Kids",Disney Channel Live
+https://www.youtube.com/channel/UCktaw9L-f65LzUUdjmCFkbQ/live
+#EXTINF:-1 tvg-chno="421" tvg-logo="file:///android_asset/logos/disney-jr.webp" group-title="USA: Kids",Disney Jr.
+https://www.youtube.com/channel/UCNcdbMyA59zE-Vk668bKWOg/live
+#EXTINF:-1 tvg-chno="422" tvg-logo="file:///android_asset/logos/disney-kids.webp" group-title="USA: Kids",Disney Kids
+https://www.youtube.com/channel/UC7Gf2tZ8coTX2ckTPgn62iQ/live
+#EXTINF:-1 tvg-chno="423" tvg-logo="file:///android_asset/logos/nick-jr.webp" group-title="USA: Kids",Nick Jr. Live
+https://www.youtube.com/channel/UCUe6ZpY6TJ0no8jI4l2iLxw/live
+#EXTINF:-1 tvg-chno="424" tvg-logo="file:///android_asset/logos/spongebob.webp" group-title="USA: Kids",SpongeBob
+https://www.youtube.com/channel/UCx27Pkk8plpiosF14qXq-VA/live
+#EXTINF:-1 tvg-chno="425" tvg-logo="file:///android_asset/logos/paw-patrol.webp" group-title="USA: Kids",PAW Patrol
+https://www.youtube.com/channel/UCSVSJ1OCSv5ClFgKFTHIDew/live
+#EXTINF:-1 tvg-chno="431" tvg-logo="file:///android_asset/logos/popeye.webp" group-title="USA: Kids",Popeye
+https://www.youtube.com/channel/UCqvXAiNyn8pd9SVPclWfJTg/live
+#EXTINF:-1 tvg-chno="433" tvg-logo="file:///android_asset/logos/nat-geo-kids.webp" group-title="USA: Kids",Nat Geo Kids
+https://www.youtube.com/channel/UCXVCgDuD_QCkI7gTKU7-tpg/live
+#EXTINF:-1 tvg-chno="435" tvg-logo="file:///android_asset/logos/disney-animation.webp" group-title="USA: Kids",Disney Animation
+https://www.youtube.com/channel/UCw7SNYrYei7F5ttQO3o-rpA/live
+#EXTINF:-1 tvg-chno="438" tvg-logo="file:///android_asset/logos/dc-kids.webp" group-title="USA: Kids",DC Kids
+https://www.youtube.com/channel/UCyu8StPfZWapR6rfW_JgqcA/live
+#EXTINF:-1 tvg-chno="439" tvg-logo="file:///android_asset/logos/marvel-hq.webp" group-title="USA: Kids",Marvel HQ
+https://www.youtube.com/channel/UCxwitsUVNzwS5XBSC5UQV8Q/live
+#EXTINF:-1 tvg-chno="441" tvg-logo="file:///android_asset/logos/power-rangers.webp" group-title="USA: Kids",Power Rangers
+https://www.youtube.com/channel/UCpgxmlXoDtkYzRQ4cJgCT5A/live
+#EXTINF:-1 tvg-chno="555" tvg-logo="file:///android_asset/logos/sesame-street.webp" group-title="USA: Kids",Sesame Street
+https://www.youtube.com/channel/UCoookXUzPciGrEZEXmh4Jjg/live
+#EXTINF:-1 tvg-chno="556" tvg-logo="file:///android_asset/logos/the-magic-school-bus.webp" group-title="USA: Kids",The Magic School Bus
+https://www.youtube.com/channel/UCi7STzPDqcOvmjm7-bEsvDg/live
+#EXTINF:-1 tvg-chno="557" tvg-logo="file:///android_asset/logos/the-powerpuff-girls.webp" group-title="USA: Kids",The Powerpuff Girls
+https://www.youtube.com/channel/UCInXezQxpWgrd7uPKeA6gPQ/live
+#EXTINF:-1 tvg-chno="558" tvg-logo="file:///android_asset/logos/ed-edd-n-eddy.webp" group-title="USA: Kids",Ed Edd n Eddy
+https://www.youtube.com/channel/UCLiD5R9zNdNmEdyr_F0w2AQ/live
+#EXTINF:-1 tvg-chno="220" tvg-logo="file:///android_asset/logos/nasa-tv.webp" group-title="USA: Documentary",NASA TV
+https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ/live
+#EXTINF:-1 tvg-chno="450" tvg-logo="file:///android_asset/logos/nat-geo-animals.webp" group-title="USA: Documentary",Nat Geo Animals
+https://www.youtube.com/channel/UCDPk9MG2RexnOMGTD-YnSnA/live
+#EXTINF:-1 tvg-chno="455" tvg-logo="file:///android_asset/logos/mythbusters.webp" group-title="USA: Documentary",MythBusters
+https://www.youtube.com/channel/UChUAaNhjdc1aN5f_29BPrhw/live
+#EXTINF:-1 tvg-chno="552" tvg-logo="file:///android_asset/logos/love-nature.webp" group-title="USA: Documentary",Love Nature
+https://www.youtube.com/channel/UCRZPkuHwaoKwTP3CYPdVldg/live
+#EXTINF:-1 tvg-chno="553" tvg-logo="file:///android_asset/logos/bloomberg-originals.webp" group-title="USA: Documentary",Bloomberg Originals
+https://www.youtube.com/channel/UCUMZ7gohGI9HcU9VNsr2FJQ/live
+#EXTINF:-1 tvg-chno="554" tvg-logo="file:///android_asset/logos/dog-whisperer.webp" group-title="USA: Documentary",Dog Whisperer
+https://www.youtube.com/channel/UCKkgCvvkkMefX-cNTOqAGsA/live
+#EXTINF:-1 tvg-chno="516" tvg-logo="file:///android_asset/logos/hamdard-tv.webp" group-title="Canada: Punjabi",Hamdard TV
+https://tv.hamdardtv.com/hamdard/index.m3u8
+#EXTINF:-1 tvg-chno="517" tvg-logo="file:///android_asset/logos/sanjha-tv.webp" group-title="Canada: Punjabi",Sanjha TV
+https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
+#EXTINF:-1 tvg-chno="518" tvg-logo="file:///android_asset/logos/apna-punjab-tv.webp" group-title="Canada: Punjabi",Apna Punjab TV
+https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
+#EXTINF:-1 tvg-chno="519" tvg-logo="file:///android_asset/logos/hyder-tv.webp" group-title="Canada: Islamic",Hyder TV
+https://cdn.live247stream.com/hyder/tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="201" tvg-logo="file:///android_asset/logos/al-jazeera.webp" group-title="World: News",Al Jazeera English
+#X-ALTERNATE:https://live-hls-web-aje-fa.thehlive.com/AJE/index.m3u8
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-chno="202" tvg-logo="file:///android_asset/logos/france-24.webp" group-title="World: News",France 24
+#X-ALTERNATE:https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
+#EXTINF:-1 tvg-chno="203" tvg-logo="file:///android_asset/logos/dw.webp" group-title="World: News",DW
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-chno="204" tvg-logo="file:///android_asset/logos/trt-world.webp" group-title="World: News",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-chno="205" tvg-logo="file:///android_asset/logos/euronews.webp" group-title="World: News",Euronews
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+#EXTINF:-1 tvg-chno="207" tvg-logo="file:///android_asset/logos/nhk-world.webp" group-title="World: News",NHK World
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-chno="208" tvg-logo="file:///android_asset/logos/cna.webp" group-title="World: News",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-chno="209" tvg-logo="file:///android_asset/logos/cgtn.webp" group-title="World: News",CGTN
+https://www.youtube.com/channel/UCgrNz-aDmcr2uuto8_DL2jg/live
+#EXTINF:-1 tvg-chno="210" tvg-logo="file:///android_asset/logos/arirang.webp" group-title="World: News",Arirang
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="211" tvg-logo="file:///android_asset/logos/africanews.webp" group-title="World: News",Africanews
+https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+#EXTINF:-1 tvg-chno="212" tvg-logo="file:///android_asset/logos/abc-news-au.webp" group-title="World: News",ABC News Australia
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-chno="217" tvg-logo="file:///android_asset/logos/i24news.webp" group-title="World: News",i24NEWS
+https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-chno="403" tvg-logo="file:///android_asset/logos/squash-tv.webp" group-title="World: Sports",Squash TV
+https://www.youtube.com/channel/UCklie6BM0fhFvzWYqQVoCTA/live
+#EXTINF:-1 tvg-chno="405" tvg-logo="file:///android_asset/logos/ht-spor.webp" group-title="World: Sports",HT Spor
+https://www.youtube.com/channel/UCK3mI2lsk3LSo8PBUc8JTSw/live
+#EXTINF:-1 tvg-chno="406" tvg-logo="file:///android_asset/logos/a-spor.webp" group-title="World: Sports",A Spor
+https://www.youtube.com/channel/UCJElRTCNEmLemgirqvsW63Q/live
+#EXTINF:-1 tvg-chno="457" tvg-logo="file:///android_asset/logos/world-rally-championship.webp" group-title="World: Sports",World Rally Championship
+https://www.youtube.com/channel/UC5G6kTnHXDz0WIBC2VGBOqg/live
+#EXTINF:-1 tvg-chno="427" tvg-logo="file:///android_asset/logos/bluey.webp" group-title="World: Kids",Bluey
+https://www.youtube.com/channel/UCVzLLZkDuFGAE2BGdBuBNBg/live
+#EXTINF:-1 tvg-chno="429" tvg-logo="file:///android_asset/logos/oggy.webp" group-title="World: Kids",Oggy
+https://www.youtube.com/channel/UCNEKMkg_DG8eAyR1BNWsSvw/live
+#EXTINF:-1 tvg-chno="430" tvg-logo="file:///android_asset/logos/smurfs.webp" group-title="World: Kids",The Smurfs
+https://www.youtube.com/channel/UCeY4C8Sbx8B4bIyREPSvORQ/live
+#EXTINF:-1 tvg-chno="434" tvg-logo="file:///android_asset/logos/zig-sharko.webp" group-title="World: Kids",Zig & Sharko
+https://www.youtube.com/channel/UCcKJJuOe2tOqgrKw0Gks-sw/live
+#EXTINF:-1 tvg-chno="436" tvg-logo="file:///android_asset/logos/baby-shark.webp" group-title="World: Kids",Baby Shark
+https://www.youtube.com/channel/UCcdwLMPsaU2ezNSJU1nFoBQ/live
+#EXTINF:-1 tvg-chno="451" tvg-logo="file:///android_asset/logos/love-nature.webp" group-title="World: Documentary",Love Nature
+https://www.youtube.com/channel/UCTzyZlFYjZCzg2ZWy91q4mw/live
+#EXTINF:-1 tvg-chno="452" tvg-logo="file:///android_asset/logos/bondi-vet.webp" group-title="World: Documentary",Bondi Vet
+https://www.youtube.com/channel/UCRnSnAq44St3dzNdgPpfChA/live
+#EXTINF:-1 tvg-chno="218" tvg-logo="file:///android_asset/logos/makkah-live.webp" group-title="World: Islamic",Makkah Live
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+#EXTINF:-1 tvg-chno="219" tvg-logo="file:///android_asset/logos/madinah-live.webp" group-title="World: Islamic",Madinah Live
+https://cdn-globecast.akamaized.net/live/eds/saudi_sunnah/hls_roku/index.m3u8
