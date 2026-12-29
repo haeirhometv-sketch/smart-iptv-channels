@@ -1,5 +1,5 @@
 #EXTM3U
-#X-LIST:2026122901
+#X-LIST:2026122902
 # Only channels the owner asked for, and only from addresses run by or for the broadcaster itself.
 # Library.inSequence puts them in order by country, then genre, then number. X-ALTERNATE lines are tried when the main address fails.
 #X-SECTION:Pakistan
@@ -84,8 +84,6 @@ https://www.youtube.com/channel/UC6UW8OOQQBGdwmnaYLh-qdw/live
 https://www.youtube.com/channel/UCzislLLPhE4aRd-k-WLdLVQ/live
 #EXTINF:-1 tvg-chno="459" tvg-logo="file:///android_asset/logos/discover-pakistan.webp" group-title="Pakistan: Entertainment",Discover Pakistan
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
-#EXTINF:-1 tvg-chno="461" tvg-logo="file:///android_asset/logos/ary-digital-live.webp" group-title="Pakistan: Entertainment",ARY Digital Live
-https://www.youtube.com/channel/UC4JCksJF76g_MdzPVBJoC3Q/live
 #EXTINF:-1 tvg-chno="462" tvg-logo="file:///android_asset/logos/pakistan-cricket-live.webp" group-title="Pakistan: Sports",Pakistan Cricket Live
 https://www.youtube.com/channel/UCiWrjBhlICf_L_RK5y6Vrxw/live
 #EXTINF:-1 tvg-chno="463" tvg-logo="file:///android_asset/logos/kids-land-urdu.webp" group-title="Pakistan: Kids",Kids Land Urdu
@@ -254,8 +252,6 @@ https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8
 https://www.youtube.com/channel/UCm0yTweyAa0PwEIp0l3N_gA/live
 #EXTINF:-1 tvg-chno="454" tvg-logo="file:///android_asset/logos/top-gear-classic.webp" group-title="UK: Entertainment",Top Gear Classic
 https://www.youtube.com/channel/UCx6xmIOXqnQ79ZI6VVpARXw/live
-#EXTINF:-1 tvg-chno="533" tvg-logo="file:///android_asset/logos/midsomer-murders.webp" group-title="UK: Entertainment",Midsomer Murders
-https://www.youtube.com/channel/UCje1uMnkMZES0ejxVOvxf1A/live
 #EXTINF:-1 tvg-chno="534" tvg-logo="file:///android_asset/logos/watchmojo-uk.webp" group-title="UK: Entertainment",WatchMojo UK
 https://www.youtube.com/channel/UCMm0YNfHOCA-bvHmOBSx-ZA/live
 #EXTINF:-1 tvg-chno="404" tvg-logo="file:///android_asset/logos/talksport.webp" group-title="UK: Sports",talkSPORT
@@ -386,8 +382,6 @@ https://www.youtube.com/channel/UCDPk9MG2RexnOMGTD-YnSnA/live
 https://www.youtube.com/channel/UChUAaNhjdc1aN5f_29BPrhw/live
 #EXTINF:-1 tvg-chno="552" tvg-logo="file:///android_asset/logos/love-nature.webp" group-title="USA: Documentary",Love Nature
 https://www.youtube.com/channel/UCRZPkuHwaoKwTP3CYPdVldg/live
-#EXTINF:-1 tvg-chno="553" tvg-logo="file:///android_asset/logos/bloomberg-originals.webp" group-title="USA: Documentary",Bloomberg Originals
-https://www.youtube.com/channel/UCUMZ7gohGI9HcU9VNsr2FJQ/live
 #EXTINF:-1 tvg-chno="554" tvg-logo="file:///android_asset/logos/dog-whisperer.webp" group-title="USA: Documentary",Dog Whisperer
 https://www.youtube.com/channel/UCKkgCvvkkMefX-cNTOqAGsA/live
 #EXTINF:-1 tvg-chno="584" tvg-logo="https://yt3.googleusercontent.com/4o29ZduZnGmxuRtqNf50bJtzmUtWaeh4W4cYuEXvQBz887R75UMRboX4zbNe71EO4hGgwwnr=s240-c-k-c0x00ffffff-no-rj" group-title="USA: Documentary",National Geographic Live
