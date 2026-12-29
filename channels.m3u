@@ -1,5 +1,5 @@
 #EXTM3U
-#X-LIST:2026122902
+#X-LIST:2026122903
 # Only channels the owner asked for, and only from addresses run by or for the broadcaster itself.
 # Library.inSequence puts them in order by country, then genre, then number. X-ALTERNATE lines are tried when the main address fails.
 #X-SECTION:Pakistan
@@ -62,8 +62,6 @@ https://www.youtube.com/channel/UCgodvJzJEzzJFaQO3rmqJbA/live
 https://www.youtube.com/channel/UCpuUm0ke4QnbEb9syWwPW8g/live
 #EXTINF:-1 tvg-chno="564" tvg-logo="file:///android_asset/logos/channel-5-news.webp" group-title="Pakistan: News",Channel 5 News
 https://www.youtube.com/channel/UC_XJhq0u8AkMaCwLDH_PjxA/live
-#EXTINF:-1 tvg-chno="565" tvg-logo="file:///android_asset/logos/ntn-news.webp" group-title="Pakistan: News",NTN News
-https://www.youtube.com/channel/UCzaXjIvOn8luqV--L7QQO3A/live
 #EXTINF:-1 tvg-chno="566" tvg-logo="file:///android_asset/logos/dm-news-urdu.webp" group-title="Pakistan: News",DM News Urdu
 https://www.youtube.com/channel/UCWs6AzDD51lkhQNEQSRYXMQ/live
 #EXTINF:-1 tvg-chno="18" tvg-logo="file:///android_asset/logos/pakistan-tv.webp" group-title="Pakistan: English news",Pakistan TV
@@ -158,8 +156,6 @@ https://www.youtube.com/channel/UCef1-8eOpJgud7szVPlZQAQ/live
 https://www.youtube.com/channel/UCYPvAwZP8pZhSMW8qs7cVCw/live
 #EXTINF:-1 tvg-chno="522" tvg-logo="file:///android_asset/logos/india-today-global.webp" group-title="India: English news",India Today Global
 https://www.youtube.com/channel/UCq6L7JFb3gqCNDD2tjWAhBw/live
-#EXTINF:-1 tvg-chno="523" tvg-logo="file:///android_asset/logos/times-now.webp" group-title="India: English news",Times Now
-https://www.youtube.com/channel/UC6RJ7-PaXg6TIH2BzZfTV7w/live
 #EXTINF:-1 tvg-chno="524" tvg-logo="file:///android_asset/logos/mirror-now.webp" group-title="India: English news",Mirror Now
 https://www.youtube.com/channel/UCWCEYVwSqr7Epo6sSCfUgiw/live
 #EXTINF:-1 tvg-chno="525" tvg-logo="file:///android_asset/logos/dd-india.webp" group-title="India: English news",DD India
@@ -382,8 +378,6 @@ https://www.youtube.com/channel/UCDPk9MG2RexnOMGTD-YnSnA/live
 https://www.youtube.com/channel/UChUAaNhjdc1aN5f_29BPrhw/live
 #EXTINF:-1 tvg-chno="552" tvg-logo="file:///android_asset/logos/love-nature.webp" group-title="USA: Documentary",Love Nature
 https://www.youtube.com/channel/UCRZPkuHwaoKwTP3CYPdVldg/live
-#EXTINF:-1 tvg-chno="554" tvg-logo="file:///android_asset/logos/dog-whisperer.webp" group-title="USA: Documentary",Dog Whisperer
-https://www.youtube.com/channel/UCKkgCvvkkMefX-cNTOqAGsA/live
 #EXTINF:-1 tvg-chno="584" tvg-logo="https://yt3.googleusercontent.com/4o29ZduZnGmxuRtqNf50bJtzmUtWaeh4W4cYuEXvQBz887R75UMRboX4zbNe71EO4hGgwwnr=s240-c-k-c0x00ffffff-no-rj" group-title="USA: Documentary",National Geographic Live
 https://www.youtube.com/channel/UCpVm7bg6pXKo1Pr6k5kxG9A/live
 #EXTINF:-1 tvg-chno="516" tvg-logo="file:///android_asset/logos/hamdard-tv.webp" group-title="Canada: Punjabi",Hamdard TV
