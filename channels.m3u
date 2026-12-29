@@ -1,5 +1,5 @@
 #EXTM3U
-#X-LIST:2026122903
+#X-LIST:2026122904
 # Only channels the owner asked for, and only from addresses run by or for the broadcaster itself.
 # Library.inSequence puts them in order by country, then genre, then number. X-ALTERNATE lines are tried when the main address fails.
 #X-SECTION:Pakistan
@@ -152,8 +152,6 @@ https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
 https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
 #EXTINF:-1 tvg-chno="520" tvg-logo="file:///android_asset/logos/cnn-news18.webp" group-title="India: English news",CNN-News18
 https://www.youtube.com/channel/UCef1-8eOpJgud7szVPlZQAQ/live
-#EXTINF:-1 tvg-chno="521" tvg-logo="file:///android_asset/logos/india-today.webp" group-title="India: English news",India Today
-https://www.youtube.com/channel/UCYPvAwZP8pZhSMW8qs7cVCw/live
 #EXTINF:-1 tvg-chno="522" tvg-logo="file:///android_asset/logos/india-today-global.webp" group-title="India: English news",India Today Global
 https://www.youtube.com/channel/UCq6L7JFb3gqCNDD2tjWAhBw/live
 #EXTINF:-1 tvg-chno="524" tvg-logo="file:///android_asset/logos/mirror-now.webp" group-title="India: English news",Mirror Now
